@@ -67,7 +67,7 @@
   <project path="packages/modules/Telephony" name="PixelOS-AOSP/android_packages_modules_Telephony" groups="pdk-cw-fs,pdk-fs" remote="github" />
   <project path="packages/modules/UprobeStats" name="PixelOS-AOSP/android_packages_modules_UprobeStats" groups="pdk-cw-fs,pdk-fs" remote="github" />
   <project path="packages/modules/Uwb" name="PixelOS-AOSP/android_packages_modules_Uwb" groups="pdk-cw-fs,pdk-fs" remote="github" />
-  <project path="packages/modules/Wifi" name="PixelOS-AOSP/android_packages_modules_Wifi" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="github" />
+  <project path="packages/modules/Wifi" name="ShinkaiProject/shinkai_packages_modules_Wifi" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="shinkai" revision="heptakaideka" />
   <project path="packages/providers/ContactsProvider" name="PixelOS-AOSP/android_packages_providers_ContactsProvider" groups="pdk-cw-fs,pdk-fs" remote="github" />
   <project path="packages/providers/DownloadProvider" name="PixelOS-AOSP/android_packages_providers_DownloadProvider" groups="pdk-cw-fs,pdk-fs" remote="github" />
   <project path="packages/providers/MediaProvider" name="PixelOS-AOSP/android_packages_providers_MediaProvider" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="github" />
