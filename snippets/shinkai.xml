@@ -34,7 +34,7 @@
   <project path="external/wpa_supplicant_8" name="PixelOS-AOSP/android_external_wpa_supplicant_8" groups="pdk" remote="github" />
   <project path="external/zstd" name="PixelOS-AOSP/android_external_zstd" groups="pdk" remote="github" />
   <project path="frameworks/av" name="ShinkaiProject/shinkai_frameworks_av" groups="pdk,sysui-studio" remote="shinkai" revision="heptakaideka" />
-  <project path="frameworks/base" name="ShinkaiProject/shinkai_frameworks_base" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="shinkai" revision="heptakaideka" />
+  <project path="frameworks/base" name="BiancaShinkaiPrjkt/shinkai_frameworks_base" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="bianca" revision="septendecim" />
   <project path="frameworks/native" name="ShinkaiProject/shinkai_frameworks_native" groups="pdk,sysui-studio" remote="shinkai" revision="heptakaideka" />
   <project path="frameworks/opt/telephony" name="ShinkaiProject/shinkai_frameworks_opt_telephony" groups="pdk,sysui-studio" remote="shinkai" revision="heptakaideka" />
   <project path="hardware/google/pixel" name="PixelOS-AOSP/android_hardware_google_pixel" groups="generic_fs,pixel,pdk-gs-arm,pdk-gs-imgtec,pdk-desktop" remote="github" />
@@ -48,9 +48,9 @@
   <project path="packages/apps/AppLocker" name="ShinkaiProject/shinkai_packages_apps_AppLocker" remote="shinkai" revision="heptakaideka" />
   <project path="packages/apps/Sandbox" name="ShinkaiProject/shinkai_packages_apps_Sandbox" remote="shinkai" revision="heptakaideka" />
   <project path="packages/apps/ParanoidSense" name="ShinkaiProject/shinkai_packages_apps_ParanoidSense" remote="shinkai" revision="heptakaideka" />
-  <project path="packages/apps/Settings" name="ShinkaiProject/shinkai_packages_apps_Settings" groups="pdk-fs,pdk-cw-tvc,sysui-studio" remote="shinkai" revision="heptakaideka" />
+  <project path="packages/apps/Settings" name="BiancaShinkaiPrjkt/shinkai_packages_apps_Settings" groups="pdk-fs,pdk-cw-tvc,sysui-studio" remote="bianca" revision="septendecim" />
   <project path="packages/apps/TouchGestures" name="PixelOS-AOSP/android_packages_apps_TouchGestures" remote="github" />
-  <project path="packages/apps/Updater" name="ShinkaiProject/shinkai_packages_apps_Updater" remote="shinkai" revision="heptakaideka" />
+  <project path="packages/apps/Updater" name="BiancaShinkaiPrjkt/shinkai_packages_apps_Updater" remote="bianca" revision="septendecim" />
   <project path="packages/apps/GameSpace" name="ShinkaiProject/shinkai_packages_apps_GameSpace" remote="shinkai" revision="heptakaideka" />
   <project path="packages/apps/LMOFreeform" name="ShinkaiProject/shinkai_packages_apps_LMOFreeform" remote="shinkai" revision="heptakaideka" />
   <project path="packages/apps/ShinkaiWalls" name="ShinkaiProject/packages_apps_ShinkaiWalls" remote="shinkai" revision="heptakaideka" />
@@ -93,7 +93,7 @@
   <project path="system/update_engine" name="PixelOS-AOSP/android_system_update_engine" groups="pdk" remote="github" />
   <project path="system/vold" name="PixelOS-AOSP/android_system_vold" groups="pdk" remote="github" />
   <project path="vendor/lineage" name="ShinkaiProject/vendor_lineage" remote="shinkai" revision="heptakaideka" />
-  <project path="vendor/custom" name="ShinkaiProject/android_vendor_shinkai" remote="shinkai" revision="heptakaideka" />
+  <project path="vendor/custom" name="BiancaShinkaiPrjkt/android_vendor_shinkai" remote="bianca" revision="septendecim" />
   <project path="vendor/custom-preference" name="PixelOS-AOSP/android_vendor_custom-preference" remote="github" />
   <project path="vendor/crowdin" name="ShinkaiProject/shinkai_vendor_crowdin" remote="shinkai" revision="heptakaideka" />
 

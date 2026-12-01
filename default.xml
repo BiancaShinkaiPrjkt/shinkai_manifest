@@ -14,6 +14,10 @@
            fetch=".."
            revision="refs/heads/heptakaideka" />
 
+  <remote  name="bianca"
+           fetch=".."
+           revision="refs/heads/septendecim" />
+
   <remote  name="github"
            fetch=".."
            revision="refs/heads/seventeen"
