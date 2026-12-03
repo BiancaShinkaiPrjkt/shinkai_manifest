@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!-- Bianca Project QPR2 (android-17.0.0_r2) overrides on branch septendecim-qpr2 -->
+
+  <!-- P1: Build system -->
+  <remove-project name="ShinkaiProject/shinkai_build" />
+  <project path="build/make" name="BiancaShinkaiPrjkt/shinkai_build" groups="pdk,sysui-studio" remote="bianca" revision="septendecim-qpr2">
+    <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
+    <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
+    <linkfile src="core" dest="build/core" />
+    <linkfile src="envsetup.sh" dest="build/envsetup.sh" />
+    <linkfile src="target" dest="build/target" />
+    <linkfile src="tools" dest="build/tools" />
+  </project>
+
+  <remove-project name="ShinkaiProject/shinkai_build_soong" />
+  <project path="build/soong" name="BiancaShinkaiPrjkt/shinkai_build_soong" groups="pdk,tradefed,sysui-studio" remote="bianca" revision="septendecim-qpr2" />
+
+  <!-- P2: Core runtime & system -->
+  <remove-project name="ShinkaiProject/shinkai_art" />
+  <project path="art" name="BiancaShinkaiPrjkt/shinkai_art" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="ShinkaiProject/shinkai_external_bouncycastle" />
+  <project path="external/bouncycastle" name="BiancaShinkaiPrjkt/shinkai_external_bouncycastle" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="ShinkaiProject/shinkai_bionic" />
+  <project path="bionic" name="BiancaShinkaiPrjkt/shinkai_bionic" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="ShinkaiProject/shinkai_system_core" />
+  <project path="system/core" name="BiancaShinkaiPrjkt/shinkai_system_core" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="ShinkaiProject/shinkai_system_sepolicy" />
+  <project path="system/sepolicy" name="BiancaShinkaiPrjkt/shinkai_system_sepolicy" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="ShinkaiProject/shinkai_bootable_recovery" />
+  <project path="bootable/recovery" name="BiancaShinkaiPrjkt/shinkai_bootable_recovery" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <!-- P3: Frameworks & mainline -->
+  <remove-project name="ShinkaiProject/shinkai_frameworks_av" />
+  <project path="frameworks/av" name="BiancaShinkaiPrjkt/shinkai_frameworks_av" groups="pdk,sysui-studio" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="BiancaShinkaiPrjkt/shinkai_frameworks_base" />
+  <project path="frameworks/base" name="BiancaShinkaiPrjkt/shinkai_frameworks_base" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="ShinkaiProject/shinkai_frameworks_native" />
+  <project path="frameworks/native" name="BiancaShinkaiPrjkt/shinkai_frameworks_native" groups="pdk,sysui-studio" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="ShinkaiProject/shinkai_frameworks_opt_telephony" />
+  <project path="frameworks/opt/telephony" name="BiancaShinkaiPrjkt/shinkai_frameworks_opt_telephony" groups="pdk,sysui-studio" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="ShinkaiProject/shinkai_packages_modules_Bluetooth" />
+  <project path="packages/modules/Bluetooth" name="BiancaShinkaiPrjkt/shinkai_packages_modules_Bluetooth" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="ShinkaiProject/shinkai_packages_modules_Wifi" />
+  <project path="packages/modules/Wifi" name="BiancaShinkaiPrjkt/shinkai_packages_modules_Wifi" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="bianca" revision="septendecim-qpr2" />
+
+  <!-- P4 & P5: Apps, vendor, and sepolicy -->
+  <remove-project name="BiancaShinkaiPrjkt/shinkai_packages_apps_Settings" />
+  <project path="packages/apps/Settings" name="BiancaShinkaiPrjkt/shinkai_packages_apps_Settings" groups="pdk-fs,pdk-cw-tvc,sysui-studio" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="BiancaShinkaiPrjkt/shinkai_packages_apps_Updater" />
+  <project path="packages/apps/Updater" name="BiancaShinkaiPrjkt/shinkai_packages_apps_Updater" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="ShinkaiProject/shinkai_packages_apps_AppLocker" />
+  <project path="packages/apps/AppLocker" name="BiancaShinkaiPrjkt/shinkai_packages_apps_AppLocker" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="ShinkaiProject/shinkai_packages_apps_Sandbox" />
+  <project path="packages/apps/Sandbox" name="BiancaShinkaiPrjkt/shinkai_packages_apps_Sandbox" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="BiancaShinkaiPrjkt/android_vendor_shinkai" />
+  <project path="vendor/custom" name="BiancaShinkaiPrjkt/android_vendor_shinkai" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="ShinkaiProject/shinkai_device_custom_sepolicy" />
+  <project path="device/custom/sepolicy" name="BiancaShinkaiPrjkt/shinkai_device_custom_sepolicy" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="ShinkaiProject/vendor_lineage" />
+  <project path="vendor/lineage" name="BiancaShinkaiPrjkt/vendor_lineage" remote="bianca" revision="septendecim-qpr2" />
+
+  <!-- P6: Private QPR2 Pixel GMS dump -->
+  <remove-project name="PixelOS-AOSP/proprietary_vendor_pixel_gms-17" />
+  <project path="vendor/pixel/gms" name="nekoshirro/proprietary_vendor_pixel_gms-17" remote="gitlab" revision="septendecim-qpr2" clone-depth="1" />
+
+  <!-- P7: External, bootable, development, and kernel overrides (ext-libs) -->
+  <remove-project name="LineageOS/android_external_conscrypt" />
+  <project path="external/conscrypt" name="BiancaShinkaiPrjkt/android_external_conscrypt" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="LineageOS/android_system_ca-certificates" />
+  <project path="system/ca-certificates" name="BiancaShinkaiPrjkt/android_system_ca-certificates" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_bootable_deprecated-ota" />
+  <project path="bootable/deprecated-ota" name="BiancaShinkaiPrjkt/android_bootable_deprecated-ota" groups="pdk-cw,pdk-arsp-ag-sot,pdk-arsp-common" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_development" />
+  <project path="development" name="BiancaShinkaiPrjkt/android_development" groups="developers,pdk-cw-fs,pdk-fs,sysui-studio" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_kernel_configs" />
+  <project path="kernel/configs" name="BiancaShinkaiPrjkt/android_kernel_configs" groups="vts,pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_external_avb" />
+  <project path="external/avb" name="BiancaShinkaiPrjkt/android_external_avb" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_external_dtc" />
+  <project path="external/dtc" name="BiancaShinkaiPrjkt/android_external_dtc" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_external_dng_sdk" />
+  <project path="external/dng_sdk" name="BiancaShinkaiPrjkt/android_external_dng_sdk" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_external_e2fsprogs" />
+  <project path="external/e2fsprogs" name="BiancaShinkaiPrjkt/android_external_e2fsprogs" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_external_exfatprogs" />
+  <project path="external/exfatprogs" name="BiancaShinkaiPrjkt/android_external_exfatprogs" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_external_freetype" />
+  <project path="external/freetype" name="BiancaShinkaiPrjkt/android_external_freetype" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_external_gptfdisk" />
+  <project path="external/gptfdisk" name="BiancaShinkaiPrjkt/android_external_gptfdisk" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_external_libcupsfilters" />
+  <project path="external/libcupsfilters" name="BiancaShinkaiPrjkt/android_external_libcupsfilters" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_external_libhevc" />
+  <project path="external/libhevc" name="BiancaShinkaiPrjkt/android_external_libhevc" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_external_libjxl" />
+  <project path="external/libjxl" name="BiancaShinkaiPrjkt/android_external_libjxl" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_external_libopenapv" />
+  <project path="external/libopenapv" name="BiancaShinkaiPrjkt/android_external_libopenapv" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_external_libpng" />
+  <project path="external/libpng" name="BiancaShinkaiPrjkt/android_external_libpng" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_external_libppd" />
+  <project path="external/libppd" name="BiancaShinkaiPrjkt/android_external_libppd" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_external_mksh" />
+  <project path="external/mksh" name="BiancaShinkaiPrjkt/android_external_mksh" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_external_tinycompress" />
+  <project path="external/tinycompress" name="BiancaShinkaiPrjkt/android_external_tinycompress" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_external_wpa_supplicant_8" />
+  <project path="external/wpa_supplicant_8" name="BiancaShinkaiPrjkt/android_external_wpa_supplicant_8" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_external_zstd" />
+  <project path="external/zstd" name="BiancaShinkaiPrjkt/android_external_zstd" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <!-- P8: Hardware and system overrides (ext-hal-sys) -->
+  <remove-project name="LineageOS/android_hardware_qcom_wlan" />
+  <project path="hardware/qcom/wlan" name="BiancaShinkaiPrjkt/android_hardware_qcom_wlan" groups="qcom,qcom_wlan,pdk-qcom" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_hardware_interfaces" />
+  <project path="hardware/interfaces" name="BiancaShinkaiPrjkt/android_hardware_interfaces" groups="pdk,sysui-studio" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_hardware_libhardware" />
+  <project path="hardware/libhardware" name="BiancaShinkaiPrjkt/android_hardware_libhardware" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_hardware_nxp_nfc" />
+  <project path="hardware/nxp/nfc" name="BiancaShinkaiPrjkt/android_hardware_nxp_nfc" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_hardware_nxp_secure_element" />
+  <project path="hardware/nxp/secure_element" name="BiancaShinkaiPrjkt/android_hardware_nxp_secure_element" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_hardware_st_nfc" />
+  <project path="hardware/st/nfc" name="BiancaShinkaiPrjkt/android_hardware_st_nfc" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_system_bpf" />
+  <project path="system/bpf" name="BiancaShinkaiPrjkt/android_system_bpf" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_system_chre" />
+  <project path="system/chre" name="BiancaShinkaiPrjkt/android_system_chre" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_system_extras" />
+  <project path="system/extras" name="BiancaShinkaiPrjkt/android_system_extras" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_system_fs_fs_mgr" />
+  <project path="system/fs/fs_mgr" name="BiancaShinkaiPrjkt/android_system_fs_fs_mgr" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_system_logging" />
+  <project path="system/logging" name="BiancaShinkaiPrjkt/android_system_logging" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_system_libfmq" />
+  <project path="system/libfmq" name="BiancaShinkaiPrjkt/android_system_libfmq" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_system_libufdt" />
+  <project path="system/libufdt" name="BiancaShinkaiPrjkt/android_system_libufdt" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_system_libziparchive" />
+  <project path="system/libziparchive" name="BiancaShinkaiPrjkt/android_system_libziparchive" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_system_media" />
+  <project path="system/media" name="BiancaShinkaiPrjkt/android_system_media" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_system_memory_libion" />
+  <project path="system/memory/libion" name="BiancaShinkaiPrjkt/android_system_memory_libion" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_system_memory_libdmabufheap" />
+  <project path="system/memory/libdmabufheap" name="BiancaShinkaiPrjkt/android_system_memory_libdmabufheap" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_system_security" />
+  <project path="system/security" name="BiancaShinkaiPrjkt/android_system_security" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_system_update_engine" />
+  <project path="system/update_engine" name="BiancaShinkaiPrjkt/android_system_update_engine" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_system_vold" />
+  <project path="system/vold" name="BiancaShinkaiPrjkt/android_system_vold" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <!-- P9: Packages overrides (ext-pkgs) -->
+  <remove-project name="PixelOS-AOSP/android_packages_apps_ContactsPicker" />
+  <project path="packages/apps/ContactsPicker" name="BiancaShinkaiPrjkt/android_packages_apps_ContactsPicker" groups="pdk-fs" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_packages_apps_TV" />
+  <project path="packages/apps/TV" name="BiancaShinkaiPrjkt/android_packages_apps_TV" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_packages_modules_adb" />
+  <project path="packages/modules/adb" name="BiancaShinkaiPrjkt/android_packages_modules_adb" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_packages_modules_Connectivity" />
+  <project path="packages/modules/Connectivity" name="BiancaShinkaiPrjkt/android_packages_modules_Connectivity" groups="pdk-cw-fs,pdk-fs" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_packages_modules_Nfc" />
+  <project path="packages/modules/Nfc" name="BiancaShinkaiPrjkt/android_packages_modules_Nfc" groups="pdk-cw-fs,pdk-fs" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_packages_modules_Permission" />
+  <project path="packages/modules/Permission" name="BiancaShinkaiPrjkt/android_packages_modules_Permission" groups="pdk-cw-fs,pdk-fs" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_packages_modules_Telephony" />
+  <project path="packages/modules/Telephony" name="BiancaShinkaiPrjkt/android_packages_modules_Telephony" groups="pdk-cw-fs,pdk-fs" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_packages_modules_UprobeStats" />
+  <project path="packages/modules/UprobeStats" name="BiancaShinkaiPrjkt/android_packages_modules_UprobeStats" groups="pdk-cw-fs,pdk-fs" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_packages_modules_Uwb" />
+  <project path="packages/modules/Uwb" name="BiancaShinkaiPrjkt/android_packages_modules_Uwb" groups="pdk-cw-fs,pdk-fs" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_packages_providers_ContactsProvider" />
+  <project path="packages/providers/ContactsProvider" name="BiancaShinkaiPrjkt/android_packages_providers_ContactsProvider" groups="pdk-cw-fs,pdk-fs" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_packages_providers_DownloadProvider" />
+  <project path="packages/providers/DownloadProvider" name="BiancaShinkaiPrjkt/android_packages_providers_DownloadProvider" groups="pdk-cw-fs,pdk-fs" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_packages_providers_MediaProvider" />
+  <project path="packages/providers/MediaProvider" name="BiancaShinkaiPrjkt/android_packages_providers_MediaProvider" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_packages_providers_TelephonyProvider" />
+  <project path="packages/providers/TelephonyProvider" name="BiancaShinkaiPrjkt/android_packages_providers_TelephonyProvider" groups="pdk-cw-fs,pdk-fs" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_packages_services_BuiltInPrintService" />
+  <project path="packages/services/BuiltInPrintService" name="BiancaShinkaiPrjkt/android_packages_services_BuiltInPrintService" groups="pdk-cw-fs,pdk-fs" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_packages_services_DeviceAsWebcam" />
+  <project path="packages/services/DeviceAsWebcam" name="BiancaShinkaiPrjkt/android_packages_services_DeviceAsWebcam" groups="pdk-cw-fs,pdk-fs" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_packages_services_Telecomm" />
+  <project path="packages/services/Telecomm" name="BiancaShinkaiPrjkt/android_packages_services_Telecomm" groups="pdk-cw-fs,pdk-fs" remote="bianca" revision="septendecim-qpr2" />
+
+  <remove-project name="PixelOS-AOSP/android_packages_services_Telephony" />
+  <project path="packages/services/Telephony" name="BiancaShinkaiPrjkt/android_packages_services_Telephony" groups="pdk-cw-fs,pdk-fs" remote="bianca" revision="septendecim-qpr2" />
+
+  <!-- System keymaster -->
+  <remove-project name="platform/system/keymaster" />
+  <project path="system/keymaster" name="BiancaShinkaiPrjkt/shinkai_system_keymaster" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+</manifest>
+

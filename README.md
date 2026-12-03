@@ -14,7 +14,7 @@ familiar with [Git and Repo](https://source.android.com/setup/build/downloading)
 To initialize your local repository, run:
 
 ```bash
-repo init --depth=1 -u https://github.com/BiancaShinkaiPrjkt/shinkai_manifest.git -b septendecim --git-lfs
+repo init --depth=1 -u https://github.com/BiancaShinkaiPrjkt/shinkai_manifest.git -b septendecim-qpr2 --git-lfs
 ```
 
 Then, sync the repository:
@@ -34,7 +34,7 @@ Initialize the ROM build environment by sourcing the envsetup.sh script:
 After cloning the device-specific sources, use lunch to configure the build for your device:
 
 ```bash
-lunch shinkai_marble-cp2a-userdebug
+lunch shinkai_marble-cp4a-userdebug
 ```
 
 Start the compilation:
