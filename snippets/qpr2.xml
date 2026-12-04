@@ -263,5 +263,8 @@
   <!-- System keymaster -->
   <remove-project name="platform/system/keymaster" />
   <project path="system/keymaster" name="BiancaShinkaiPrjkt/shinkai_system_keymaster" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
+  <!-- Prebuilt Vanadium Browser (arm64 / x86_64) -->
+  <project path="external/vanadium" name="grapheneos/platform_external_vanadium" remote="gitlab" revision="17-qpr2" clone-depth="1" />
+
 </manifest>
 
