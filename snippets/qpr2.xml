@@ -266,5 +266,9 @@
   <!-- Prebuilt Vanadium Browser (arm64 / x86_64) -->
   <project path="vendor/vanadium" name="grapheneos/platform_external_vanadium" remote="gitlab" revision="17-qpr2" clone-depth="1" />
 
+  <!-- Lineage compat shims (QPR2 audio V6 / libaudiofoundation_system) -->
+  <remove-project name="LineageOS/android_hardware_lineage_compat" />
+  <project path="hardware/lineage/compat" name="BiancaShinkaiPrjkt/android_hardware_lineage_compat" remote="bianca" revision="septendecim-qpr2" />
+
 </manifest>
 
