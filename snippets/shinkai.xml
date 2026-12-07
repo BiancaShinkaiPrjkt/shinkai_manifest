@@ -52,7 +52,7 @@
   <project path="packages/apps/TouchGestures" name="PixelOS-AOSP/android_packages_apps_TouchGestures" remote="github" />
   <project path="packages/apps/Updater" name="BiancaShinkaiPrjkt/shinkai_packages_apps_Updater" remote="bianca" revision="septendecim" />
   <project path="packages/apps/GameSpace" name="ShinkaiProject/shinkai_packages_apps_GameSpace" remote="shinkai" revision="heptakaideka" />
-  <project path="packages/apps/LMOFreeform" name="ShinkaiProject/shinkai_packages_apps_LMOFreeform" remote="shinkai" revision="heptakaideka" />
+  <project path="packages/apps/LMOFreeform" name="BiancaShinkaiPrjkt/shinkai_packages_apps_LMOFreeform" remote="bianca" revision="septendecim-qpr2" />
   <project path="packages/apps/ShinkaiWalls" name="ShinkaiProject/packages_apps_ShinkaiWalls" remote="shinkai" revision="heptakaideka" />
   <project path="packages/apps/AppDataBackup" name="ShinkaiProject/shinkai_packages_apps_AppDataBackup" remote ="shinkai" revision="heptakaideka" />
   <project path="packages/apps/ContactsPicker" name="PixelOS-AOSP/android_packages_apps_ContactsPicker" groups="pdk-fs" remote="github" />
