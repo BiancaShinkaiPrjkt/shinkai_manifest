@@ -270,5 +270,9 @@
   <remove-project name="LineageOS/android_hardware_lineage_compat" />
   <project path="hardware/lineage/compat" name="BiancaShinkaiPrjkt/android_hardware_lineage_compat" remote="bianca" revision="septendecim-qpr2" />
 
+  <!-- Lineage device settings resources (QPR2 platform_apis for SettingsLib) -->
+  <remove-project name="LineageOS/android_packages_resources_devicesettings" />
+  <project path="packages/resources/devicesettings" name="BiancaShinkaiPrjkt/android_packages_resources_devicesettings" remote="bianca" revision="septendecim-qpr2" />
+
 </manifest>
 
