@@ -148,7 +148,7 @@
   <project path="external/zstd" name="BiancaShinkaiPrjkt/android_external_zstd" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
 
   <!-- P8: Hardware and system overrides (ext-hal-sys) -->
-  <remove-project name="LineageOS/android_hardware_qcom_wlan" />
+  <remove-project name="LineageOS/android_hardware_qcom_wlan" path="hardware/qcom/wlan" />
   <project path="hardware/qcom/wlan" name="BiancaShinkaiPrjkt/android_hardware_qcom_wlan" groups="qcom,qcom_wlan,pdk-qcom" remote="bianca" revision="septendecim-qpr2" />
 
   <remove-project name="PixelOS-AOSP/android_hardware_interfaces" />
