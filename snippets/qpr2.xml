@@ -274,5 +274,9 @@
   <remove-project name="LineageOS/android_packages_resources_devicesettings" />
   <project path="packages/resources/devicesettings" name="BiancaShinkaiPrjkt/android_packages_resources_devicesettings" remote="bianca" revision="septendecim-qpr2" />
 
+  <!-- QCOM core-utils-vendor (QPR2 local_include_dirs fix) -->
+  <remove-project name="LineageOS/android_vendor_qcom_opensource_core-utils-vendor" />
+  <project path="vendor/qcom/opensource/core-utils-vendor" name="BiancaShinkaiPrjkt/android_vendor_qcom_opensource_core-utils-vendor" remote="bianca" revision="septendecim-qpr2" />
+
 </manifest>
 
