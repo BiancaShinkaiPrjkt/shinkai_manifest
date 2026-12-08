@@ -279,11 +279,11 @@
   <project path="vendor/qcom/opensource/core-utils-vendor" name="BiancaShinkaiPrjkt/android_vendor_qcom_opensource_core-utils-vendor" remote="bianca" revision="septendecim-qpr2" />
 
   <!-- QCOM sm8450-6.6 display HAL (QPR2 C++23 fixes) -->
-  <remove-project name="LineageOS/android_hardware_qcom_display" />
+  <remove-project name="LineageOS/android_hardware_qcom_display" path="hardware/qcom-caf/sm8450-6.6/display/hal" />
   <project path="hardware/qcom-caf/sm8450-6.6/display/hal" name="BiancaShinkaiPrjkt/android_hardware_qcom_display" groups="qcom" remote="bianca" revision="septendecim-qpr2-caf-sm8450-6.6" />
 
   <!-- QCOM sm8450-6.6 audio PAL (QPR2 C++23 fixes) -->
-  <remove-project name="LineageOS/android_vendor_qcom_opensource_arpal-lx" />
+  <remove-project name="LineageOS/android_vendor_qcom_opensource_arpal-lx" path="hardware/qcom-caf/sm8450-6.6/audio/pal" />
   <project path="hardware/qcom-caf/sm8450-6.6/audio/pal" name="BiancaShinkaiPrjkt/android_vendor_qcom_opensource_arpal-lx" groups="qcom,waipio-6.6-vendor" remote="bianca" revision="septendecim-qpr2-caf-sm8450-6.6" />
 
 </manifest>
