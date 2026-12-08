@@ -87,7 +87,7 @@
   <project path="hardware/qcom-caf/sm8450-6.6/audio/primary-hal" name="BiancaShinkaiPrjkt/android_hardware_qcom_audio-ar" groups="qcom,waipio-6.6-vendor" revision="septendecim-qpr2-caf-sm8450-6.6" remote="github" />
   <project path="hardware/qcom-caf/sm8450-6.6/data-ipa-cfg-mgr" name="LineageOS/android_vendor_qcom_opensource_data-ipa-cfg-mgr" groups="qcom,waipio-6.6-vendor" revision="lineage-24.0-caf-sm8450-6.6" remote="lineageos" />
   <project path="hardware/qcom-caf/sm8450-6.6/dataipa" name="LineageOS/android_vendor_qcom_opensource_dataipa" groups="qcom,waipio-6.6-vendor" revision="lineage-24.0-caf-sm8450-6.6" remote="lineageos" />
-  <project path="hardware/qcom-caf/sm8450-6.6/display/core" name="LineageOS/android_vendor_qcom_opensource_display-core" groups="qcom" revision="lineage-24.0-caf-sm8450-6.6" remote="lineageos" />
+  <project path="hardware/qcom-caf/sm8450-6.6/display/core" name="BiancaShinkaiPrjkt/android_vendor_qcom_opensource_display-core" groups="qcom" revision="septendecim-qpr2-caf-sm8450-6.6" remote="github" />
   <project path="hardware/qcom-caf/sm8450-6.6/display/hal" name="LineageOS/android_hardware_qcom_display" groups="qcom" revision="lineage-24.0-caf-sm8450-6.6" remote="lineageos" />
   <project path="hardware/qcom-caf/sm8450-6.6/display/intf" name="LineageOS/android_vendor_qcom_opensource_display-intf" groups="qcom" revision="lineage-24.0-caf-sm8450-6.6" remote="lineageos" />
   <project path="hardware/qcom-caf/sm8550/audio/agm" name="LineageOS/android_vendor_qcom_opensource_agm" groups="qcom,kailua-audio" revision="lineage-24.0-caf-sm8550" remote="lineageos" />
