@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
   <project path="art" name="ShinkaiProject/shinkai_art" groups="pdk" remote="shinkai" revision="heptakaideka" />
-  <project path="bionic" name="ShinkaiProject/shinkai_bionic" groups="pdk" remote="shinkai" revision="heptakaideka" />
+  <project path="bionic" name="BiancaShinkaiPrjkt/shinkai_bionic" groups="pdk" remote="bianca" revision="septendecim" />
   <project path="bootable/deprecated-ota" name="PixelOS-AOSP/android_bootable_deprecated-ota" groups="pdk-cw,pdk-arsp-ag-sot,pdk-arsp-common" remote="github" />
   <project path="bootable/recovery" name="ShinkaiProject/shinkai_bootable_recovery" groups="pdk" remote="shinkai" revision="heptakaideka" />
   <project path="build/make" name="ShinkaiProject/shinkai_build" groups="pdk,sysui-studio" remote="shinkai" revision="heptakaideka">
@@ -14,7 +14,7 @@
   </project>
   <project path="build/soong" name="ShinkaiProject/shinkai_build_soong" groups="pdk,tradefed,sysui-studio" remote="shinkai" revision="heptakaideka" />
   <project path="development" name="PixelOS-AOSP/android_development" groups="developers,pdk-cw-fs,pdk-fs,sysui-studio" remote="github" />
-  <project path="device/custom/sepolicy" name="ShinkaiProject/shinkai_device_custom_sepolicy" remote="shinkai" />
+  <project path="device/custom/sepolicy" name="BiancaShinkaiPrjkt/shinkai_device_custom_sepolicy" remote="bianca" revision="septendecim" />
   <project path="external/avb" name="PixelOS-AOSP/android_external_avb" groups="pdk" remote="github" />
   <project path="external/bouncycastle" name="ShinkaiProject/shinkai_external_bouncycastle" groups="pdk" remote="shinkai" revision="heptakaideka" />
   <project path="external/dtc" name="PixelOS-AOSP/android_external_dtc" groups="pdk" remote="github" />
@@ -39,7 +39,7 @@
   <project path="frameworks/opt/telephony" name="ShinkaiProject/shinkai_frameworks_opt_telephony" groups="pdk,sysui-studio" remote="shinkai" revision="heptakaideka" />
   <project path="hardware/google/pixel" name="PixelOS-AOSP/android_hardware_google_pixel" groups="generic_fs,pixel,pdk-gs-arm,pdk-gs-imgtec,pdk-desktop" remote="github" />
   <project path="hardware/google/pixel-sepolicy" name="PixelOS-AOSP/android_hardware_google_pixel-sepolicy" groups="generic_fs,pixel,pdk-desktop" remote="github" />
-  <project path="hardware/interfaces" name="PixelOS-AOSP/android_hardware_interfaces" groups="pdk,sysui-studio" remote="github" />
+  <project path="hardware/interfaces" name="BiancaShinkaiPrjkt/android_hardware_interfaces" groups="pdk,sysui-studio" remote="bianca" revision="septendecim" />
   <project path="hardware/libhardware" name="PixelOS-AOSP/android_hardware_libhardware" groups="pdk" remote="github" />
   <project path="hardware/nxp/nfc" name="PixelOS-AOSP/android_hardware_nxp_nfc" groups="pdk" remote="github" />
   <project path="hardware/nxp/secure_element" name="PixelOS-AOSP/android_hardware_nxp_secure_element" groups="pdk" remote="github" />
@@ -86,12 +86,12 @@
   <project path="system/libufdt" name="PixelOS-AOSP/android_system_libufdt" groups="pdk" remote="github" />
   <project path="system/libziparchive" name="PixelOS-AOSP/android_system_libziparchive" groups="pdk" remote="github" />
   <project path="system/media" name="PixelOS-AOSP/android_system_media" groups="pdk" remote="github" />
-  <project path="system/sepolicy" name="ShinkaiProject/shinkai_system_sepolicy" groups="pdk" remote="shinkai" revision="heptakaideka" />
+  <project path="system/sepolicy" name="BiancaShinkaiPrjkt/shinkai_system_sepolicy" groups="pdk" remote="bianca" revision="septendecim" />
   <project path="system/memory/libion" name="PixelOS-AOSP/android_system_memory_libion" groups="pdk" remote="github" />
   <project path="system/memory/libdmabufheap" name="PixelOS-AOSP/android_system_memory_libdmabufheap" groups="pdk" remote="github" />
   <project path="system/security" name="PixelOS-AOSP/android_system_security" groups="pdk" remote="github" />
   <project path="system/update_engine" name="PixelOS-AOSP/android_system_update_engine" groups="pdk" remote="github" />
-  <project path="system/vold" name="PixelOS-AOSP/android_system_vold" groups="pdk" remote="github" />
+  <project path="system/vold" name="BiancaShinkaiPrjkt/android_system_vold" groups="pdk" remote="bianca" revision="septendecim" />
   <project path="vendor/lineage" name="ShinkaiProject/vendor_lineage" remote="shinkai" revision="heptakaideka" />
   <project path="vendor/custom" name="BiancaShinkaiPrjkt/android_vendor_shinkai" remote="bianca" revision="septendecim" />
   <project path="vendor/custom-preference" name="PixelOS-AOSP/android_vendor_custom-preference" remote="github" />
