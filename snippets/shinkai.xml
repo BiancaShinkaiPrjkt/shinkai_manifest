@@ -30,6 +30,7 @@
   <project path="external/libpng" name="PixelOS-AOSP/android_external_libpng" groups="pdk" remote="github" />
   <project path="external/libppd" name="PixelOS-AOSP/android_external_libppd" groups="pdk" remote="github" />
   <project path="external/mksh" name="PixelOS-AOSP/android_external_mksh" groups="pdk" remote="github" />
+  <project path="external/rust/crates/openssl" name="crdroidandroid/android_external_rust_crates_openssl" groups="pdk" remote="github" revision="17.0" />
   <project path="external/tinycompress" name="PixelOS-AOSP/android_external_tinycompress" groups="pdk" remote="github" />
   <project path="external/wpa_supplicant_8" name="PixelOS-AOSP/android_external_wpa_supplicant_8" groups="pdk" remote="github" />
   <project path="external/zstd" name="PixelOS-AOSP/android_external_zstd" groups="pdk" remote="github" />
