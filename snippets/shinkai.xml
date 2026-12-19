@@ -3,7 +3,7 @@
   <project path="art" name="ShinkaiProject/shinkai_art" groups="pdk" remote="shinkai" revision="heptakaideka" />
   <project path="bionic" name="BiancaShinkaiPrjkt/shinkai_bionic" groups="pdk" remote="bianca" revision="septendecim" />
   <project path="bootable/deprecated-ota" name="PixelOS-AOSP/android_bootable_deprecated-ota" groups="pdk-cw,pdk-arsp-ag-sot,pdk-arsp-common" remote="github" />
-  <project path="bootable/recovery" name="ShinkaiProject/shinkai_bootable_recovery" groups="pdk" remote="shinkai" revision="heptakaideka" />
+  <project path="bootable/recovery" name="BiancaShinkaiPrjkt/shinkai_bootable_recovery" groups="pdk" remote="bianca" revision="septendecim" />
   <project path="build/make" name="ShinkaiProject/shinkai_build" groups="pdk,sysui-studio" remote="shinkai" revision="heptakaideka">
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
     <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
@@ -33,9 +33,9 @@
   <project path="external/tinycompress" name="PixelOS-AOSP/android_external_tinycompress" groups="pdk" remote="github" />
   <project path="external/wpa_supplicant_8" name="PixelOS-AOSP/android_external_wpa_supplicant_8" groups="pdk" remote="github" />
   <project path="external/zstd" name="PixelOS-AOSP/android_external_zstd" groups="pdk" remote="github" />
-  <project path="frameworks/av" name="ShinkaiProject/shinkai_frameworks_av" groups="pdk,sysui-studio" remote="shinkai" revision="heptakaideka" />
+  <project path="frameworks/av" name="BiancaShinkaiPrjkt/shinkai_frameworks_av" groups="pdk,sysui-studio" remote="bianca" revision="septendecim" />
   <project path="frameworks/base" name="BiancaShinkaiPrjkt/shinkai_frameworks_base" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="bianca" revision="septendecim" />
-  <project path="frameworks/native" name="ShinkaiProject/shinkai_frameworks_native" groups="pdk,sysui-studio" remote="shinkai" revision="heptakaideka" />
+  <project path="frameworks/native" name="BiancaShinkaiPrjkt/shinkai_frameworks_native" groups="pdk,sysui-studio" remote="bianca" revision="septendecim" />
   <project path="frameworks/opt/telephony" name="ShinkaiProject/shinkai_frameworks_opt_telephony" groups="pdk,sysui-studio" remote="shinkai" revision="heptakaideka" />
   <project path="hardware/google/pixel" name="PixelOS-AOSP/android_hardware_google_pixel" groups="generic_fs,pixel,pdk-gs-arm,pdk-gs-imgtec,pdk-desktop" remote="github" />
   <project path="hardware/google/pixel-sepolicy" name="PixelOS-AOSP/android_hardware_google_pixel-sepolicy" groups="generic_fs,pixel,pdk-desktop" remote="github" />
