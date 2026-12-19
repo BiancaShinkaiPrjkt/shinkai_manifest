@@ -31,7 +31,6 @@
   <project path="external/libppd" name="PixelOS-AOSP/android_external_libppd" groups="pdk" remote="github" />
   <project path="external/mksh" name="PixelOS-AOSP/android_external_mksh" groups="pdk" remote="github" />
   <project path="external/tinycompress" name="PixelOS-AOSP/android_external_tinycompress" groups="pdk" remote="github" />
-  <project path="external/vanadium" name="grapheneos/platform_external_vanadium" remote="gitlab" revision="17" clone-depth="1" />
   <project path="external/wpa_supplicant_8" name="PixelOS-AOSP/android_external_wpa_supplicant_8" groups="pdk" remote="github" />
   <project path="external/zstd" name="PixelOS-AOSP/android_external_zstd" groups="pdk" remote="github" />
   <project path="frameworks/av" name="ShinkaiProject/shinkai_frameworks_av" groups="pdk,sysui-studio" remote="shinkai" revision="heptakaideka" />
@@ -97,6 +96,7 @@
   <project path="vendor/custom" name="BiancaShinkaiPrjkt/android_vendor_shinkai" remote="bianca" revision="septendecim" />
   <project path="vendor/custom-preference" name="PixelOS-AOSP/android_vendor_custom-preference" remote="github" />
   <project path="vendor/crowdin" name="ShinkaiProject/shinkai_vendor_crowdin" remote="shinkai" revision="heptakaideka" />
+  <project path="vendor/vanadium" name="grapheneos/platform_external_vanadium" remote="gitlab" revision="17" clone-depth="1" />
 
   <!-- Tools -->
   <project path="lineage/scripts" name="PixelOS-AOSP/scripts" groups="tools" remote="github" revision="main" />
