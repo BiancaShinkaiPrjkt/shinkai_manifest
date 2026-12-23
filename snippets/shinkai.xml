@@ -94,7 +94,7 @@
   <project path="system/security" name="BiancaShinkaiPrjkt/android_system_security" groups="pdk" remote="bianca" revision="septendecim" />
   <project path="system/update_engine" name="PixelOS-AOSP/android_system_update_engine" groups="pdk" remote="github" />
   <project path="system/vold" name="BiancaShinkaiPrjkt/android_system_vold" groups="pdk" remote="bianca" revision="septendecim" />
-  <project path="vendor/lineage" name="ShinkaiProject/vendor_lineage" remote="shinkai" revision="heptakaideka" />
+  <project path="vendor/lineage" name="BiancaShinkaiPrjkt/vendor_lineage" remote="bianca" revision="septendecim" />
   <project path="vendor/custom" name="BiancaShinkaiPrjkt/android_vendor_shinkai" remote="bianca" revision="septendecim" />
   <project path="vendor/custom-preference" name="PixelOS-AOSP/android_vendor_custom-preference" remote="github" />
   <project path="vendor/crowdin" name="ShinkaiProject/shinkai_vendor_crowdin" remote="shinkai" revision="heptakaideka" />
