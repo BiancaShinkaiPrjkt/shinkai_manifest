@@ -1143,5 +1143,6 @@
   <include name="snippets/remove.xml" />
   <include name="snippets/lineage.xml" />
   <include name="snippets/shinkai.xml" />
+  <include name="snippets/kernel-6.6.xml" />
 
 </manifest>
