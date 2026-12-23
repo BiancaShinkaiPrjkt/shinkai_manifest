@@ -5,6 +5,19 @@
            fetch="https://android.googlesource.com"
            review="https://android-review.googlesource.com/" />
 
+  <remote  name="lineageos"
+           fetch=".."
+           revision="refs/heads/lineage-24.0"
+           review="review.lineageos.org" />
+
+  <remote  name="shinkai"
+           fetch=".."
+           revision="refs/heads/heptakaideka" />
+
+  <remote  name="bianca"
+           fetch=".."
+           revision="refs/heads/septendecim-qpr2" />
+
   <remote  name="github"
            fetch=".."
            revision="refs/heads/seventeen-qpr2"
@@ -1129,6 +1142,6 @@
 
   <include name="snippets/remove.xml" />
   <include name="snippets/lineage.xml" />
-  <include name="snippets/pixelos.xml" />
+  <include name="snippets/shinkai.xml" />
 
 </manifest>
