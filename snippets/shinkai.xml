@@ -96,4 +96,5 @@
   <project path="vendor/pixel/launcher" name="PixelOS-AOSP/proprietary_vendor_pixel_launcher" remote="gitlab" />
   <project path="vendor/pixel/sounds" name="PixelOS-AOSP/proprietary_vendor_pixel_sounds" remote="gitlab" />
   <project path="vendor/pixel/themepicker" name="PixelOS-AOSP/proprietary_vendor_pixel_themepicker" remote="gitlab" />
+  <project path="external/rust/crates/openssl" name="android_external_rust_crates_openssl" groups="pdk" remote="bianca" revision="septendecim-qpr2" />
 </manifest>

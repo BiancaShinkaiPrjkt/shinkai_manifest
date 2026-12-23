@@ -58,4 +58,5 @@
   <remove-project name="platform/system/vold" />
   <remove-project name="platform/system/zygote" />
   <remove-project name="trusty/lib" />
+  <remove-project name="platform/external/rust/crates/openssl" />
 </manifest>
