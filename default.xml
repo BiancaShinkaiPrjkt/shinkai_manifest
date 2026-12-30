@@ -8,6 +8,9 @@
   <remote  name="shinkai"
            fetch=".."
            revision="refs/heads/heptakaideka-deuteros" />
+  <remote  name="bianca"
+           fetch="https://github.com/"
+           revision="refs/heads/septendecim-altera" />
 
   <remote  name="github"
            fetch=".."
@@ -1134,5 +1137,6 @@
   <include name="snippets/remove.xml" />
   <include name="snippets/lineage.xml" />
   <include name="snippets/shinkai.xml" />
+  <include name="snippets/kernel-6.6.xml" />
 
 </manifest>
