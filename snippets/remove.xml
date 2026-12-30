@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
   <remove-project name="kernel/configs" />
+  <remove-project name="platform/art" />
   <remove-project name="platform/bionic" />
   <remove-project name="platform/build" />
   <remove-project name="platform/build/soong" />
@@ -17,6 +18,7 @@
   <remove-project name="platform/external/gptfdisk" />
   <remove-project name="platform/external/libjxl" />
   <remove-project name="platform/external/mksh" />
+  <remove-project name="platform/external/rust/crates/openssl" />
   <remove-project name="platform/external/skia" />
   <remove-project name="platform/external/tinycompress" />
   <remove-project name="platform/external/XMP-Toolkit-SDK" />

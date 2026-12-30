@@ -1,20 +1,22 @@
-# PixelOS
+# Shinkai Project AOSP
+
+![Shinkai](https://github.com/ShinkaiProject/.github/blob/main/ShinkaiBanner.png?raw=true)
 
 ## Getting Started
 
-To get started with the PixelOS source code, you'll need to be
+To get started with the Shinkai Project source code (Android 17 QPR2), you'll need to be
 familiar with [Git and Repo](https://source.android.com/setup/build/downloading).
 
 To initialize your local repository, run:
 
 ```bash
-repo init -u https://github.com/PixelOS-AOSP/android_manifest.git -b seventeen-qpr2 --git-lfs
+repo init --depth=1 -u https://github.com/ShinkaiProject/shinkai_manifest.git -b heptakaideka-deuteros --git-lfs
 ```
 
 Then, sync the repository:
 
 ```bash
-repo sync
+repo sync --force-sync --no-clone-bundle --no-tags
 ```
 
 ## Building the System
@@ -22,7 +24,7 @@ repo sync
 Initialize the ROM build environment by sourcing the envsetup.sh script:
 
 ```bash
-source build/envsetup.sh
+. b*/env*
 ```
 
 After cloning the device-specific sources, use breakfast to configure the build for your device:
@@ -34,8 +36,5 @@ breakfast devicecodename
 Start the compilation:
 
 ```bash
-m pixelos
+mka shinkai
 ```
-
-## Submitting Patches
-Patches are always welcome! Feel free to submit your patches via [PixelOS Gerrit](https://review.pixelos.net/).

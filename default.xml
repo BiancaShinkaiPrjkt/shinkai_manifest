@@ -5,6 +5,10 @@
            fetch="https://android.googlesource.com"
            review="https://android-review.googlesource.com/" />
 
+  <remote  name="shinkai"
+           fetch=".."
+           revision="refs/heads/heptakaideka-deuteros" />
+
   <remote  name="github"
            fetch=".."
            revision="refs/heads/seventeen-qpr2"
@@ -1129,6 +1133,6 @@
 
   <include name="snippets/remove.xml" />
   <include name="snippets/lineage.xml" />
-  <include name="snippets/pixelos.xml" />
+  <include name="snippets/shinkai.xml" />
 
 </manifest>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
   <!-- LineageOS additions -->
-  <project path="device/lineage/sepolicy" name="PixelOS-External/android_device_lineage_sepolicy" remote="github" />
+  <project path="device/lineage/sepolicy" name="ShinkaiProject/device_shinkai_sepolicy" remote="shinkai" />
   <project path="external/bash" name="PixelOS-External/android_external_bash" remote="github" />
   <project path="external/conscrypt" name="PixelOS-External/android_external_conscrypt" groups="pdk" remote="github" />
   <project path="external/htop" name="PixelOS-External/android_external_htop" remote="github" />
